@@ -1,0 +1,24 @@
+{
+    "name": "ajo/savings-app",
+    "description": "A modular weekly savings web application built with PHP and MySQL.",
+    "type": "project",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Ajo",
+            "email": "support@ajo.org.ng"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
+
